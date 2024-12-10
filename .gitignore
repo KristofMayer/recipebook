@@ -1,4 +1,5 @@
-.env
 /node_modules/**
 todo.todo
 notes.md
+config.bat
+node_modules
